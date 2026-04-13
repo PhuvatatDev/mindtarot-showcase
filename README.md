@@ -9,10 +9,11 @@
   Built from scratch to store, live in production.
 </p>
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.pvtdev.mindtarot"><img src="badge-google-play.png" alt="Get it on Google Play" height="55" /></a>&nbsp;
+<table align="center"><tr><td>
+  <a href="https://play.google.com/store/apps/details?id=com.pvtdev.mindtarot"><img src="badge-google-play.png" alt="Get it on Google Play" height="55" /></a>
+</td><td>
   <a href="https://apps.apple.com/app/mindtarot/id6757782630"><img src="badge-app-store.svg" alt="Download on the App Store" height="38" /></a>
-</p>
+</td></tr></table>
 
 <p align="center">
   <a href="https://mindtarotapp.com">Website</a>
