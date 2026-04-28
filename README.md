@@ -31,6 +31,22 @@ The app handles everything: authentication, subscription payments, AI pipeline, 
 
 ---
 
+## Founder & Vision
+
+MindTarot was created in collaboration with **Chiara Regazzoni**, professional tarot reader and therapist, founder of La Tarot Académie. Chiara brings years of practice combining tarot with introspective psychology, and her expertise shapes every interpretation, prompt, and feature in the app.
+
+### Why introspection, not prediction
+
+MindTarot is introspective by design. Cards are not used for fortune-telling or divination. They serve as a starting point for self-reflection: each draw becomes an invitation to explore emotions, recognize patterns, and grow in self-awareness.
+
+The AI does not give answers. It accompanies a personal reflection, contextualizing each card based on the user's intention, emotional state, and past journal entries. The app speaks the user's language and respects their autonomy.
+
+### Positioning
+
+MindTarot sits at the intersection of tarot, personal development, and well-being. It is not a divination app, not a meditation app, and not a substitute for therapy. It is a daily companion for introspection, available in English, French, and Russian.
+
+---
+
 ## Screenshots
 
 <p align="center">
@@ -109,7 +125,7 @@ The Domain layer is pure Dart — zero Firebase imports. Switching from Firebase
 - 4 spread types: 1-card, 3-card, 5-card, Messenger (7 cards)
 - 78 cards (22 Major + 56 Minor Arcana), upright/reversed
 - Interactive card selection animation
-- Quota system (Free: 1 draw/day, Premium: unlimited)
+- Tier-based quota system (Free vs Premium)
 
 ### AI Interpretation
 - Personalized readings based on intention, emotions, and cards drawn
